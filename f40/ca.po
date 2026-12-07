@@ -34,8 +34,8 @@ msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: anaconda-devel@lists.fedoraproject.org\n"
 "POT-Creation-Date: 2024-08-08 01:12+0000\n"
-"PO-Revision-Date: 2026-11-02 22:18+0000\n"
-"Last-Translator: David Medina <dmedinacpnl@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 06:34+0000\n"
+"Last-Translator: naly zzwd <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan <https://translate.fedoraproject.org/projects/"
 "anaconda/f40/ca/>\n"
 "Language: ca\n"
@@ -43,7 +43,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: pyanaconda/vnc.py:272
 msgid ""
@@ -383,8 +383,8 @@ msgid ""
 "%s is now successfully installed and ready for you to use!\n"
 "Go ahead and quit the application to start using it!"
 msgstr ""
-"%s s'ha instal·lat correctament i ja està a punt per utilitzar-se!\n"
-"Seguiu endavant i sortiu de l'aplicació per començar a utilitzar-ho!"
+"%s s'ha instal·lat correctament i ja està a punt per fer-lo servir!\n"
+"Sortiu de l'aplicació per començar a utilitzar-lo!"
 
 #: pyanaconda/ui/gui/spokes/installation_progress.py:115
 #, python-format
@@ -392,8 +392,8 @@ msgid ""
 "%s is now successfully installed and ready for you to use!\n"
 "Go ahead and reboot your system to start using it!"
 msgstr ""
-"%s s'ha instal·lat correctament i ja està a punt per utilitzar-se!\n"
-"Seguiu endavant i reinicieu el sistema per començar a utilitzar-ho!"
+"%s s'ha instal·lat correctament i ja està a punt per fer-lo servir!\n"
+"Reinicieu el sistema per començar a utilitzar-lo!"
 
 #: pyanaconda/modules/storage/bootloader/base.py:436
 #, python-format
@@ -417,7 +417,7 @@ msgstr "({} lliures)"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:818
 msgid "/boot cannot be of type \"lvmlv\" on s390x"
-msgstr ""
+msgstr "/boot no pot ser del tipus «lvmlv» a s390x"
 
 #: pyanaconda/modules/storage/bootloader/base.py:190
 msgid "/boot file system"
@@ -477,6 +477,11 @@ msgid ""
 "<b>NTS</b> - If checked, indicates support for Network Time Security "
 "authentication."
 msgstr ""
+"<b>Pool</b > - Si està marcat, indica que el nom d'amfitrió fa referència a "
+"un agrupament de servidors.\n"
+"\n"
+"<b>NTS</b> - Si està marcat, indica que s'admet l'autenticació Network Time "
+"Security."
 
 #: pyanaconda/ui/gui/spokes/lib/refresh.glade:118
 msgid ""
@@ -539,6 +544,9 @@ msgid ""
 "performance for most installations, it is recommended to specify a swap "
 "partition."
 msgstr ""
+"No s'ha especificat cap partició d'intercanvi. Per millorar "
+"significativament el rendiment en la majoria d'instal·lacions, es recomana "
+"especificar una partició d'intercanvi."
 
 #: pyanaconda/ui/gui/spokes/keyboard.glade:466
 msgid "ADD A KEYBOARD LAYOUT"
@@ -655,6 +663,8 @@ msgctxt "GUI|User"
 msgid ""
 "Add ad_ministrative privileges to this user account (wheel group membership)"
 msgstr ""
+"Afegeix privilegis d'ad_ministrador a aquest compte d'usuari (pertinença al "
+"grup wheel)"
 
 #: pyanaconda/ui/gui/spokes/network.glade:35
 msgid "Add device"
@@ -694,7 +704,7 @@ msgstr "Permet l'ini de sessió de root per SSH amb contrasenya"
 #: pyanaconda/ui/gui/spokes/user.glade:271
 msgctxt "GUI|User"
 msgid "Allow this user to run the 'sudo' command."
-msgstr ""
+msgstr "Permet que aquest usuari executi l'ordre «sudo»."
 
 #: pyanaconda/ui/gui/spokes/keyboard.glade:331
 msgid "Alt + Shift to switch layouts."
@@ -920,10 +930,9 @@ msgid "Bond"
 msgstr "Enllaç"
 
 #: pyanaconda/network.py:500
-#, fuzzy, python-format
-#| msgid "Bond %(interface_name)s (%(list_of_slaves)s) connected"
+#, python-format
 msgid "Bond %(interface_name)s (%(list_of_ports)s) connected"
-msgstr "Connectat a l'enllaç %(interface_name)s (%(list_of_ports)s)"
+msgstr "Enllaç %(interface_name)s (%(list_of_ports)s) connectat"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:123
 msgid "Boot"
@@ -943,10 +952,9 @@ msgid "Bridge"
 msgstr "Pont"
 
 #: pyanaconda/network.py:508
-#, fuzzy, python-format
-#| msgid "Bridge %(interface_name)s (%(list_of_slaves)s) connected"
+#, python-format
 msgid "Bridge %(interface_name)s (%(list_of_ports)s) connected"
-msgstr "Connectat al pont %(interface_name)s (%(list_of_ports)s)"
+msgstr "Pont %(interface_name)s (%(list_of_ports)s) connectat"
 
 #: pyanaconda/core/storage.py:87 pyanaconda/core/storage.py:94
 msgid "Btrfs"
@@ -957,16 +965,12 @@ msgid "Btrfs file system is not supported."
 msgstr "El sistema de fitxers btrfs no està suportat."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1141
-#, fuzzy
-#| msgid ""
-#| "Btrfs partition \"%(device)s\" has a format of \"%(format)s\", but should "
-#| "have a format of \"btrfs\"."
 msgid ""
 "Btrfs partition \"{}\" has a format of \"{}\", but should have a format of "
 "\"btrfs\"."
 msgstr ""
-"La partició BTRFS \"%(device)s\" té un format \"%(format)s\", però hauria de "
-"tenir el format \"btrfs\"."
+"La partició Btrfs «{}» té el format «{}», però hauria de tenir el format «"
+"btrfs»."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:226
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:493
@@ -1059,7 +1063,7 @@ msgstr "CONFIGURACIÓ DEL PUNT DE MUNTATGE"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:8
 msgid "CONNECT TO RED HAT"
-msgstr ""
+msgstr "CONNECTA AMB RED HAT"
 
 #: pyanaconda/ui/gui/spokes/user.glade:10
 #: pyanaconda/ui/gui/spokes/user.glade:400
@@ -1101,10 +1105,8 @@ msgid "Cancel"
 msgstr "Cancel·la"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:311
-#, fuzzy
-#| msgid "Cannot install to unpartitionable device \"%s\"."
 msgid "Cannot install to unpartitionable device \"{}\"."
-msgstr "No es pot instal·lar en el dispositiu sense particionatge «%s»."
+msgstr "No es pot instal·lar en el dispositiu no particionable «{}»."
 
 #: pyanaconda/modules/storage/partitioning/manual/manual_partitioning.py:143
 msgid "Cannot reformat Btrfs volume '{}' with existing subvolumes"
@@ -1204,10 +1206,8 @@ msgid "Configure NTP servers"
 msgstr "Configura els servidors NTP"
 
 #: pyanaconda/ui/gui/spokes/lib/ntp_dialog.glade:76
-#, fuzzy
-#| msgid "Configure NTP servers"
 msgid "Configure Network Time Servers"
-msgstr "Configura els servidors NTP"
+msgstr "Configura els servidors d'hora de xarxa"
 
 #: pyanaconda/ui/gui/spokes/datetime_spoke.glade:307
 msgctxt "GUI|Date and Time"
@@ -1246,10 +1246,8 @@ msgid "Configuring storage"
 msgstr "S'està configurant l'emmagatzematge"
 
 #: pyanaconda/modules/payloads/payload/dnf/transaction_progress.py:45
-#, fuzzy
-#| msgid "Configuring %s"
 msgid "Configuring {}"
-msgstr "S'està configurant %s"
+msgstr "S'està configurant {}"
 
 #: pyanaconda/ui/gui/spokes/user.glade:196
 #: pyanaconda/ui/gui/spokes/root_password.glade:263
@@ -1270,10 +1268,8 @@ msgid "Connected"
 msgstr "Connectat"
 
 #: pyanaconda/ui/gui/spokes/subscription.py:1067
-#, fuzzy
-#| msgid "Connected"
 msgid "Connected to Red Hat Insights"
-msgstr "Connectat"
+msgstr "Connectat amb Red Hat Insights"
 
 #: pyanaconda/vnc.py:182
 msgid "Connected!"
@@ -1362,7 +1358,7 @@ msgstr ""
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:458
 msgid "Custom base URL"
-msgstr ""
+msgstr "URL base personalitzat"
 
 #: pyanaconda/ui/gui/spokes/storage.py:305
 #: pyanaconda/ui/tui/spokes/storage.py:151
@@ -1371,7 +1367,7 @@ msgstr "S'ha seleccionat particionatge personalitzat"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:506
 msgid "Custom server URL"
-msgstr ""
+msgstr "URL del servidor personalitzat"
 
 #: pyanaconda/ui/lib/software.py:82
 msgid "Custom software selected"
@@ -1446,10 +1442,8 @@ msgid "Deployment complete: {}"
 msgstr "Desplegament finalitzat: {}"
 
 #: pyanaconda/modules/payloads/payload/rpm_ostree/installation.py:596
-#, fuzzy
-#| msgid "Deployment starting: %s"
 msgid "Deployment starting: {}"
-msgstr "Inici del desplegament: %s"
+msgstr "Inici del desplegament: {}"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:137
 #: pyanaconda/ui/gui/spokes/lib/custom_storage_helpers.glade:221
@@ -1552,6 +1546,9 @@ msgid ""
 "with root account. This will prevent unintended administrative access to the "
 "system."
 msgstr ""
+"Si inhabiliteu el compte de root, es bloquejarà el compte i s'inhabilitarà "
+"l'accés remot amb el compte de root. Això evitarà accessos administratius no "
+"desitjats al sistema."
 
 #: pyanaconda/ui/gui/spokes/network.py:101
 msgid "Disconnected"
@@ -1597,16 +1594,12 @@ msgstr "No existeix el disc «{}» indicat a l'orde ignoredisk."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:306
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:325
-#, fuzzy
-#| msgid "Disk \"%s\" given in part command does not exist."
 msgid "Disk \"{}\" given in part command does not exist."
-msgstr "El disc «%s» que heu proporcionat en l'ordre part no existeix."
+msgstr "El disc «{}» indicat a l'ordre part no existeix."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:319
-#, fuzzy
-#| msgid "Disk \"%s\" in part command is not partitioned."
 msgid "Disk \"{}\" in part command is not partitioned."
-msgstr "El disc «%s» que heu indicat en l'ordre part no està particionat."
+msgstr "El disc «{}» indicat a l'ordre part no està particionat."
 
 #: pyanaconda/ui/gui/spokes/lib/dasdfmt.glade:248
 msgid "Disk formatting complete."
@@ -1660,16 +1653,12 @@ msgstr ""
 "({total_percent}%) fet."
 
 #: pyanaconda/modules/payloads/payload/live_image/installation.py:131
-#, fuzzy
-#| msgid "Downloading packages"
 msgid "Downloading {}"
-msgstr "S'estan baixant els paquets"
+msgstr "S'està baixant {}"
 
 #: pyanaconda/modules/payloads/payload/live_image/download_progress.py:54
-#, fuzzy
-#| msgid "Downloading %(url)s (%(pct)d%%)"
 msgid "Downloading {} ({}%)"
-msgstr "S'està baixant %(url)s (%(pct)d%%)"
+msgstr "S'està baixant {} ({} %)"
 
 #: pyanaconda/ui/gui/spokes/lib/installation_source_helpers.py:212
 msgid "Duplicate repository names"
@@ -1713,11 +1702,11 @@ msgstr "Servidor buit"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:283
 msgid "Enabled if supported by the installing machine"
-msgstr ""
+msgstr "Habilitat si la màquina d'instal·lació ho admet"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:284
 msgid "Enabled unconditionally"
-msgstr ""
+msgstr "Habilitat incondicionalment"
 
 #: pyanaconda/ui/gui/spokes/root_password.glade:167
 msgctxt "GUI|Password"
@@ -1725,6 +1714,8 @@ msgid ""
 "Enabling the root account will allow you to set a root password and "
 "optionally enable remote access to root account on this system."
 msgstr ""
+"Si habiliteu el compte de root, podreu establir-ne la contrasenya i, "
+"opcionalment, habilitar l'accés remot al compte de root en aquest sistema."
 
 #: pyanaconda/ui/gui/spokes/lib/custom_storage_helpers.glade:836
 msgid "Encrypt"
@@ -1834,19 +1825,15 @@ msgstr ""
 
 #: pyanaconda/errors.py:206
 msgid "Error detail: "
-msgstr ""
+msgstr "Detall de l'error: "
 
 #: pyanaconda/core/constants.py:276
-#, fuzzy
-#| msgid "Error setting up base repository"
 msgid "Error setting up repositories"
-msgstr "S'ha produït un error en preparar el dipòsit base"
+msgstr "S'ha produït un error en configurar els dipòsits"
 
 #: pyanaconda/modules/storage/devicetree/utils.py:79
-#, fuzzy
-#| msgid "Escrow certificate %s requires the network."
 msgid "Escrow certificate {} requires the network."
-msgstr "El certificat de custòdia %s necessita tenir accés a la xarxa."
+msgstr "El certificat de custòdia {} necessita accés a la xarxa."
 
 #: pyanaconda/ui/gui/spokes/network.py:285
 msgid "Ethernet"
@@ -1913,20 +1900,16 @@ msgid "Failed to save storage configuration"
 msgstr "No s'ha pogut desar la configuració de l'emmagatzematge"
 
 #: pyanaconda/ui/gui/spokes/installation_source.py:254
-#, fuzzy
-#| msgid "Failed to set up installation source; check the repo url."
 msgid "Failed to set up installation source; check the NFS configuration."
 msgstr ""
-"Ha fallat la configuració de l'origen de la instal·lació; comproveu l'url "
-"del dipòsit."
+"No s'ha pogut configurar l'origen de la instal·lació; comproveu la "
+"configuració de NFS."
 
 #: pyanaconda/ui/gui/spokes/installation_source.py:445
-#, fuzzy
-#| msgid "Failed to set up installation source; check the repo url."
 msgid "Failed to set up installation sources; check their configurations."
 msgstr ""
-"Ha fallat la configuració de l'origen de la instal·lació; comproveu l'url "
-"del dipòsit."
+"No s'han pogut configurar els orígens de la instal·lació; comproveu-ne la "
+"configuració."
 
 #: pyanaconda/ui/gui/spokes/custom_storage.py:1847
 msgid "Failed to unlock encrypted block device."
@@ -1983,6 +1966,11 @@ msgid ""
 "supported on IBM z14 and earlier models, therefore choose to disable it if "
 "you intend to boot the installed system on such models."
 msgstr ""
+"El microprogramari verificarà la integritat del nucli de Linux durant "
+"l'arrencada si l'arrencada segura està habilitada i configurada a la "
+"màquina. L'arrencada segura no s'admet als models IBM z14 i anteriors, per "
+"tant, opteu per desactivar-la si voleu arrencar el sistema instal·lat en "
+"aquests models."
 
 #: pyanaconda/modules/storage/platform.py:41
 msgid "First sector of boot partition"
@@ -1994,11 +1982,11 @@ msgstr "Fix"
 
 #: pyanaconda/modules/payloads/source/flatpak/flatpak.py:49
 msgid "Flatpak"
-msgstr ""
+msgstr "Flatpak"
 
 #: pyanaconda/modules/payloads/payload/rpm_ostree/flatpak_installation.py:57
 msgid "Flatpak installation has finished"
-msgstr "S'ha finalitzat la instal·lació flatpak"
+msgstr "S'ha acabat la instal·lació de Flatpak"
 
 #: pyanaconda/modules/storage/platform.py:195
 msgid ""
@@ -2332,7 +2320,7 @@ msgstr ""
 #: pyanaconda/ui/gui/spokes/subscription.glade:403
 #: pyanaconda/ui/gui/spokes/subscription.glade:856
 msgid "Insights"
-msgstr ""
+msgstr "Insights"
 
 #: data/liveinst/liveinst.desktop:4
 msgid "Install"
@@ -2415,10 +2403,8 @@ msgid "Installation source not set up"
 msgstr "L'origen de la instal·lació no està configurat"
 
 #: pyanaconda/modules/payloads/payload/rpm_ostree/flatpak_installation.py:41
-#, fuzzy
-#| msgid "Starting Flatpak installation"
 msgid "Installing Flatpak applications"
-msgstr "S'està inicia la instal·lació Flatpak"
+msgstr "S'estan instal·lant les aplicacions Flatpak"
 
 #: pyanaconda/installation.py:450
 msgid "Installing boot loader"
@@ -2442,10 +2428,8 @@ msgstr "S'instal·la el programari"
 
 #: pyanaconda/modules/payloads/payload/rpm_ostree/flatpak_manager.py:203
 #: pyanaconda/modules/payloads/payload/dnf/transaction_progress.py:43
-#, fuzzy
-#| msgid "Installing %s"
 msgid "Installing {}"
-msgstr "S'està instal·lant %s"
+msgstr "S'està instal·lant {}"
 
 #: pyanaconda/ui/gui/spokes/advanced_storage.glade:425
 #: pyanaconda/ui/gui/spokes/advanced_storage.glade:593
@@ -2493,6 +2477,8 @@ msgid ""
 "Invalid input. Specify the Desired Capacity in whole or decimal numbers, "
 "with an appropriate unit."
 msgstr ""
+"Entrada no vàlida. Especifiqueu la capacitat desitjada en nombres sencers o "
+"decimals, amb la unitat adequada."
 
 #: pyanaconda/ui/tui/spokes/storage.py:828
 msgid "Invalid mount point given"
@@ -2637,15 +2623,15 @@ msgstr "La commutació entre disposicions no està configurada."
 
 #: pyanaconda/modules/payloads/source/live_os/live_os.py:54
 msgid "Live OS"
-msgstr ""
+msgstr "Sistema autònom"
 
 #: pyanaconda/modules/payloads/source/live_image/live_image.py:57
 msgid "Live image"
-msgstr ""
+msgstr "Imatge autònoma"
 
 #: pyanaconda/modules/payloads/source/live_tar/live_tar.py:43
 msgid "Live tarball"
-msgstr ""
+msgstr "Arxiu tar autònom"
 
 #: data/liveinst/liveinst-setup.desktop:4
 msgid "Liveinst Setup"
@@ -2668,10 +2654,8 @@ msgid "Local media via SE/HMC"
 msgstr "Mitjans locals via SE/HMC"
 
 #: pyanaconda/modules/payloads/source/repo_files/repo_files.py:53
-#, fuzzy
-#| msgid "Additional repositories"
 msgid "Local repositories"
-msgstr "Dipòsits addicionals"
+msgstr "Dipòsits locals"
 
 #: pyanaconda/ui/gui/spokes/welcome.glade:258
 msgid "Locales"
@@ -2683,33 +2667,20 @@ msgstr "Ubicació"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:896
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:961
-#, fuzzy
-#| msgid "Logical volume \"%s\" given in logvol command does not exist."
 msgid "Logical volume \"{}\" given in logvol command does not exist."
-msgstr ""
-"El volum lògic «%s» que heu proporcionat en l'ordre logvol no existeix."
+msgstr "El volum lògic «{}» indicat a l'ordre logvol no existeix."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:928
-#, fuzzy
-#| msgid ""
-#| "Logical volume name \"%(logvol)s\" is already in use in volume group "
-#| "\"%(volgroup)s\"."
 msgid "Logical volume name \"{}\" is already in use in volume group \"{}\"."
-msgstr ""
-"El nom del volum lògic «%(logvol)s» ja s'utilitza en el grup de volums "
-"«%(volgroup)s»."
+msgstr "El nom del volum lògic «{}» ja s'utilitza al grup de volums «{}»."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:934
-#, fuzzy
-#| msgid ""
-#| "Logical volume size \"%(logvolSize)s\" must be larger than the volume "
-#| "group extent size of \"%(extentSize)s\"."
 msgid ""
 "Logical volume size \"{}\" must be larger than the volume group extent size "
 "of \"{}\"."
 msgstr ""
-"La mida del volum lògic «%(logvolSize)s» ha de ser superior que la mida "
-"d'extensió del grup de volums de «%(extentSize)s»."
+"La mida del volum lògic «{}» ha de ser superior a la mida d'extensió del "
+"grup de volums, «{}»."
 
 #: pyanaconda/ui/gui/spokes/custom_storage.py:96
 #: pyanaconda/ui/gui/spokes/custom_storage.glade:81
@@ -2746,7 +2717,7 @@ msgstr "Minuts amunt"
 
 #: pyanaconda/core/kickstart/addon.py:128
 msgid "Missing name of the %addon section."
-msgstr ""
+msgstr "Manca el nom de la secció %addon."
 
 #: pyanaconda/ui/gui/spokes/advanced_storage.glade:523
 msgid "Mode"
@@ -2810,7 +2781,7 @@ msgstr "Mou la disposició seleccionada am_unt"
 
 #: pyanaconda/ui/gui/spokes/network.glade:1307
 msgid "My ssid"
-msgstr ""
+msgstr "El meu ssid"
 
 #: pyanaconda/ui/gui/spokes/network.glade:449
 #: pyanaconda/ui/gui/spokes/network.glade:2587
@@ -2974,10 +2945,8 @@ msgid "No credentials (discovery authentication disabled)"
 msgstr "Sense credencials (autentificació inhabilitada per al descobriment)"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:161
-#, fuzzy
-#| msgid "No disk found for specified BIOS disk \"%s\"."
 msgid "No disk found for specified BIOS disk \"{}\"."
-msgstr "No s'ha trobat cap disc per al disc BIOS especificat «%s»."
+msgstr "No s'ha trobat cap disc per al disc BIOS especificat «{}»."
 
 #: pyanaconda/ui/gui/spokes/custom_storage.py:736
 msgid "No disks assigned"
@@ -3011,10 +2980,8 @@ msgstr ""
 "realitzar la instal·lació."
 
 #: pyanaconda/modules/storage/partitioning/manual/manual_partitioning.py:89
-#, fuzzy
-#| msgid "No format on device '%s'"
 msgid "No format on device '{}'"
-msgstr "Sense format al dispositiu «%s»"
+msgstr "Sense format al dispositiu «{}»"
 
 #: pyanaconda/core/payload.py:187
 msgid "No host url"
@@ -3039,11 +3006,11 @@ msgstr "No hi ha cap repositori configurat."
 
 #: pyanaconda/ui/gui/spokes/subscription.py:1080
 msgid "No subscriptions are attached to the system"
-msgstr ""
+msgstr "No hi ha cap subscripció adjunta al sistema"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:918
 msgid "No subscriptions have been attached to the system"
-msgstr ""
+msgstr "No s'ha adjuntat cap subscripció al sistema"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:881
 msgid ""
@@ -3105,10 +3072,8 @@ msgid "Not connected"
 msgstr "No connectat"
 
 #: pyanaconda/ui/gui/spokes/subscription.py:1069
-#, fuzzy
-#| msgid "Connected"
 msgid "Not connected to Red Hat Insights"
-msgstr "Connectat"
+msgstr "No connectat amb Red Hat Insights"
 
 #: pyanaconda/startup_utils.py:96
 msgid "Not enough RAM"
@@ -3234,10 +3199,8 @@ msgstr "Partició d'arrencada PReP"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:214
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:481
-#, fuzzy
-#| msgid "PV partition \"%s\" is defined multiple times."
 msgid "PV partition \"{}\" is defined multiple times."
-msgstr "La partició PV «%s» s'ha definit diverses vegades."
+msgstr "La partició PV «{}» s'ha definit diverses vegades."
 
 #: pyanaconda/ui/gui/spokes/software_selection.glade:206
 msgid "Page size:"
@@ -3249,10 +3212,8 @@ msgstr "Pare"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:254
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:349
-#, fuzzy
-#| msgid "Partition \"%s\" given in part command does not exist."
 msgid "Partition \"{}\" given in part command does not exist."
-msgstr "La partició «%s» que heu proporcionat en l'ordre part no existeix."
+msgstr "La partició «{}» indicada a l'ordre part no existeix."
 
 #: pyanaconda/ui/tui/spokes/storage.py:575
 msgid "Partition Scheme Options"
@@ -3339,10 +3300,8 @@ msgid "Paths"
 msgstr "Camins"
 
 #: pyanaconda/modules/payloads/payload/rpm_ostree/flatpak_installation.py:52
-#, fuzzy
-#| msgid "Performing post-installation setup tasks"
 msgid "Performing post-installation Flatpak tasks"
-msgstr "S'estan realitzant les tasques de configuració de post-instal·lació"
+msgstr "S'estan fent les tasques de Flatpak posteriors a la instal·lació"
 
 #: pyanaconda/installation.py:484
 #: pyanaconda/modules/payloads/payload/dnf/transaction_progress.py:49
@@ -3350,16 +3309,12 @@ msgid "Performing post-installation setup tasks"
 msgstr "S'estan realitzant les tasques de configuració de post-instal·lació"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:718
-#, fuzzy
-#| msgid ""
-#| "Physical volume \"%(device)s\" has a format of \"%(format)s\", but should "
-#| "have a format of \"lvmpv\"."
 msgid ""
 "Physical volume \"{}\" has a format of \"{}\", but should have a format of "
 "\"lvmpv\"."
 msgstr ""
-"El volum físic «%(device)s» té el format «%(format)s», però ha de tenir el "
-"format «lvmpv»."
+"El volum físic «{}» té el format «{}», però hauria de tenir el format «lvmpv"
+"»."
 
 #: pyanaconda/ui/tui/hubs/__init__.py:136 pyanaconda/ui/tui/hubs/summary.py:152
 msgid "Please complete all spokes before continuing"
@@ -3394,7 +3349,7 @@ msgstr ""
 
 #: pyanaconda/ui/gui/spokes/subscription.py:1125
 msgid "Please enable network access before connecting to Red Hat."
-msgstr ""
+msgstr "Habiliteu l'accés a la xarxa abans de connectar-vos amb Red Hat."
 
 #: pyanaconda/modules/storage/partitioning/interactive/utils.py:396
 msgid "Please enter a mount point."
@@ -3620,29 +3575,20 @@ msgid "RAID Level:"
 msgstr "Nivell RAID:"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:521
-#, fuzzy
-#| msgid "RAID device  \"%s\" given in raid command does not exist."
 msgid "RAID device  \"{}\" given in raid command does not exist."
-msgstr ""
-"El dispositiu RAID «%s» que heu proporcionat en l'ordre raid no existeix."
+msgstr "El dispositiu RAID «{}» indicat a l'ordre raid no existeix."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:546
-#, fuzzy
-#| msgid ""
-#| "RAID device \"%(device)s\" has a format of \"%(format)s\", but should "
-#| "have a format of \"mdmember\"."
 msgid ""
 "RAID device \"{}\" has a format of \"{}\", but should have a format of "
 "\"mdmember\"."
 msgstr ""
-"El dispositiu RAID «%(device)s» té el format «%(format)s», però ha de tenir "
-"el format «mdmember»."
+"El dispositiu RAID «{}» té el format «{}», però hauria de tenir el format «"
+"mdmember»."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:202
-#, fuzzy
-#| msgid "RAID partition \"%s\" is defined multiple times."
 msgid "RAID partition \"{}\" is defined multiple times."
-msgstr "La partició RAID «%s» s'ha definit diverses vegades."
+msgstr "La partició RAID «{}» s'ha definit diverses vegades."
 
 #: pyanaconda/modules/storage/bootloader/base.py:347
 #, python-format
@@ -3721,7 +3667,7 @@ msgstr "REESCANEJA ELS DISCS"
 
 #: pyanaconda/ui/gui/spokes/root_password.glade:8
 msgid "ROOT ACCOUNT"
-msgstr ""
+msgstr "COMPTE DE ROOT"
 
 #: pyanaconda/ui/gui/spokes/root_password.glade:413
 msgid "ROOT PASSWORD"
@@ -3729,7 +3675,7 @@ msgstr "CONTRASENYA DE ROOT"
 
 #: pyanaconda/modules/payloads/source/rpm_ostree/rpm_ostree.py:53
 msgid "RPM OSTree"
-msgstr ""
+msgstr "RPM OSTree"
 
 #: pyanaconda/modules/payloads/source/rpm_ostree_container/rpm_ostree_container.py:49
 msgid "RPM OSTree Container"
@@ -3754,7 +3700,7 @@ msgstr "Espai reclamable"
 
 #: pyanaconda/modules/payloads/source/cdn/cdn.py:48
 msgid "Red Hat CDN"
-msgstr ""
+msgstr "CDN de Red Hat"
 
 #: pyanaconda/modules/payloads/source/cdn/initialization.py:44
 msgid "Red Hat CDN is unavailable for this installation."
@@ -3762,7 +3708,7 @@ msgstr ""
 
 #: pyanaconda/ui/gui/spokes/software_selection.py:203
 msgid "Red Hat CDN requires registration."
-msgstr ""
+msgstr "El CDN de Red Hat requereix registre."
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:420
 msgid ""
@@ -3771,11 +3717,16 @@ msgid ""
 "vulnerabilities, and compliance, and analyzing costs. For more information, "
 "visit the Red Hat Insights information page."
 msgstr ""
+"Red Hat Insights té com a objectiu augmentar l'eficiència i la velocitat de "
+"les TI en infraestructures híbrides mitjançant la identificació i "
+"priorització de riscos, la gestió de vulnerabilitats i del compliment "
+"normatiu, i l'anàlisi de costos. Per a més informació, visiteu la pàgina "
+"informativa de Red Hat Insights."
 
 #: pyanaconda/ui/gui/spokes/installation_source.glade:197
 msgctxt "GUI|Software Source"
 msgid "Red Hat _CDN"
-msgstr ""
+msgstr "_CDN de Red Hat"
 
 #: pyanaconda/ui/gui/spokes/custom_storage.glade:735
 msgctxt "GUI|Custom Partitioning|Configure"
@@ -3898,6 +3849,8 @@ msgid ""
 "Return partitioning to the original state before you made any changes. This "
 "is not a destructive operation."
 msgstr ""
+"Torna les particions a l'estat original d'abans de fer cap canvi. No és una "
+"operació destructiva."
 
 #: pyanaconda/ui/gui/spokes/advstorage/iscsi.glade:431
 msgctxt "GUI|Advanced Storage|iSCSI|Configure|Reverse CHAP"
@@ -3973,10 +3926,8 @@ msgstr "SE/HMC"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:24
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:77
-#, fuzzy
-#| msgid "SELECTED DISKS"
 msgid "SELECTED DISKS AND BOOT LOADER"
-msgstr "DISCS SELECCIONATS"
+msgstr "DISCS I CARREGADOR D'ARRENCADA SELECCIONATS"
 
 #: pyanaconda/ui/tui/spokes/installation_source.py:342
 msgid "SERVER:/PATH"
@@ -3988,7 +3939,7 @@ msgstr "SKU"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:336
 msgid "SLA"
-msgstr ""
+msgstr "SLA"
 
 #: pyanaconda/ui/gui/spokes/subscription.py:1055
 msgid "SLA: {}"
@@ -4026,10 +3977,8 @@ msgid "SYSTEM"
 msgstr "SISTEMA"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:993
-#, fuzzy
-#| msgid "SYSTEM"
 msgid "SYSTEM PURPOSE"
-msgstr "SISTEMA"
+msgstr "PROPÒSIT DEL SISTEMA"
 
 #: pyanaconda/ui/lib/storage.py:283
 msgid "Saving storage configuration..."
@@ -4060,10 +4009,8 @@ msgid "Search _By:"
 msgstr "Cerca _per:"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:249
-#, fuzzy
-#| msgid "Security"
 msgid "Secure Boot"
-msgstr "Seguretat"
+msgstr "Arrencada segura"
 
 #: pyanaconda/ui/gui/spokes/network.glade:1245
 msgid "Security"
@@ -4082,16 +4029,12 @@ msgstr ""
 "varies, solament 1 disc serà utilitzat."
 
 #: pyanaconda/ui/gui/spokes/network.glade:340
-#, fuzzy
-#| msgid "Select all"
 msgid "Select a network"
-msgstr "Selecciona-ho tot"
+msgstr "Seleccioneu una xarxa"
 
 #: pyanaconda/ui/gui/spokes/network.glade:207
-#, fuzzy
-#| msgid "Writing network configuration"
 msgid "Select a network to configure"
-msgstr "S'està escrivint la configuració de la xarxa"
+msgstr "Seleccioneu una xarxa per configurar-la"
 
 #: pyanaconda/ui/tui/spokes/storage.py:611
 msgid "Select a partition scheme configuration."
@@ -4144,10 +4087,8 @@ msgid "Selected Layouts"
 msgstr "Disposicions seleccionades"
 
 #: pyanaconda/ui/gui/spokes/lib/cart.glade:94
-#, fuzzy
-#| msgid "Selected Device"
 msgid "Selected disks"
-msgstr "Dispositiu seleccionat"
+msgstr "Discs seleccionats"
 
 #: pyanaconda/modules/storage/checker/utils.py:534
 msgid ""
@@ -4173,7 +4114,7 @@ msgstr "Dispositius de servei"
 #: pyanaconda/ui/gui/spokes/subscription.glade:386
 msgctxt "GUI|Subscription|Set System Purpose"
 msgid "Set System Purpose"
-msgstr ""
+msgstr "Estableix el propòsit del sistema"
 
 #: pyanaconda/ui/gui/spokes/network.glade:2526
 msgid "Set as current system host name."
@@ -4254,6 +4195,11 @@ msgid ""
 "rhel-smt to understand potential risks and learn about ways to mitigate "
 "these risks."
 msgstr ""
+"El Simultaneous Multithreading (SMT) pot millorar el rendiment de "
+"determinades càrregues de treball, però introdueix diversos problemes de "
+"seguretat divulgats públicament. Podeu desactivar l'SMT, cosa que pot "
+"afectar el rendiment. Llegiu https://red.ht/rhel-smt per entendre els riscos "
+"potencials i conèixer maneres de mitigar-los."
 
 #: pyanaconda/core/constants.py:159
 msgid ""
@@ -4264,6 +4210,12 @@ msgid ""
 "red.ht/rhel-smt to understand your potential risks and learn about other "
 "ways to mitigate these risks."
 msgstr ""
+"La tecnologia Simultaneous Multithreading (SMT) pot millorar el rendiment de "
+"determinades càrregues de treball, però introdueix diversos problemes de "
+"seguretat divulgats públicament. Teniu l'opció de desactivar l'SMT, cosa que "
+"pot afectar el rendiment. Si decidiu mantenir l'SMT activat, llegiu https://"
+"red.ht/rhel-smt per entendre els riscos potencials i conèixer altres maneres "
+"de mitigar-los."
 
 #: pyanaconda/ui/gui/spokes/lib/custom_storage_helpers.glade:557
 msgid "Single"
@@ -4272,33 +4224,27 @@ msgstr "Individual"
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:848
 msgid "Size cannot be decided on from kickstart nor obtained from device."
 msgstr ""
+"No es pot determinar la mida a partir del kickstart ni obtenir-la del "
+"dispositiu."
 
 #: pyanaconda/rescue.py:315
 msgid "Skip to shell"
 msgstr "Vés al shell"
 
 #: pyanaconda/modules/storage/snapshot/device.py:56
-#, fuzzy
-#| msgid "Snapshot %s already exists."
 msgid "Snapshot {} already exists."
-msgstr "Ja existeix la instantània %s."
+msgstr "Ja existeix la instantània {}."
 
 #: pyanaconda/modules/storage/snapshot/device.py:45
-#, fuzzy
-#| msgid "Snapshot: origin \"%s\" doesn't exists!"
 msgid "Snapshot: origin \"{}\" doesn't exist!"
-msgstr "Instantània: No existeix l'origen «%s»!"
+msgstr "Instantània: no existeix l'origen «{}»!"
 
 #: pyanaconda/modules/storage/snapshot/device.py:50
-#, fuzzy
-#| msgid ""
-#| "Snapshot: origin \"%(origin)s\" of snapshot \"%(name)s\" is not a valid "
-#| "thin LV device."
 msgid ""
 "Snapshot: origin \"{}\" of snapshot \"{}\" is not a valid thin LV device."
 msgstr ""
-"Instantània: l'origen \"%(origin)s\" de la instantània \"%(name)s\" no és un "
-"dispositiu LV disgregat."
+"Instantània: l'origen «{}» de la instantània «{}» no és un dispositiu LV "
+"disgregat vàlid."
 
 #: pyanaconda/ui/tui/spokes/software_selection.py:68
 #: pyanaconda/ui/tui/spokes/software_selection.py:324
@@ -4310,22 +4256,12 @@ msgid "Some of the repomd.xml files have changed or are unreachable."
 msgstr ""
 
 #: pyanaconda/modules/payloads/payload/dnf/dnf_manager.py:587
-#, fuzzy
-#| msgid ""
-#| "Some packages, groups or modules are broken, the installation will be "
-#| "aborted."
 msgid "Some packages, groups or modules are broken."
-msgstr ""
-"Alguns paquets, grups o mòduls estan trencats, la instal·lació s'avortarà."
+msgstr "Alguns paquets, grups o mòduls estan trencats."
 
 #: pyanaconda/modules/payloads/payload/dnf/dnf_manager.py:583
-#, fuzzy
-#| msgid ""
-#| "Some packages, groups or modules are broken, the installation will be "
-#| "aborted."
 msgid "Some packages, groups or modules are missing."
-msgstr ""
-"Alguns paquets, grups o mòduls estan trencats, la instal·lació s'avortarà."
+msgstr "Falten alguns paquets, grups o mòduls."
 
 #: pyanaconda/ui/gui/spokes/software_selection.py:207
 #: pyanaconda/ui/tui/spokes/software_selection.py:168
@@ -4453,11 +4389,11 @@ msgstr "Formats admesos: %s"
 #: pyanaconda/modules/payloads/payload/live_image/installation.py:410
 #: pyanaconda/modules/payloads/payload/live_image/installation_progress.py:75
 msgid "Synchronizing writes to disk"
-msgstr ""
+msgstr "S'estan sincronitzant les escriptures al disc"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:803
 msgid "System Purpose"
-msgstr ""
+msgstr "Propòsit del sistema"
 
 #: pyanaconda/ui/lib/software.py:119
 msgid "System performance gains for memory-intensive workloads"
@@ -4502,10 +4438,9 @@ msgid "Team"
 msgstr "Equip"
 
 #: pyanaconda/network.py:504
-#, fuzzy, python-format
-#| msgid "Team %(interface_name)s (%(list_of_slaves)s) connected"
+#, python-format
 msgid "Team %(interface_name)s (%(list_of_ports)s) connected"
-msgstr "Connectat a l'equip %(interface_name)s (%(list_of_ports)s)"
+msgstr "Equip %(interface_name)s (%(list_of_ports)s) connectat"
 
 #: pyanaconda/ui/gui/spokes/keyboard.py:425
 msgid "Testing layouts configuration not available."
@@ -4638,10 +4573,8 @@ msgstr ""
 "dels que heu seleccionat actualment ({count})."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:604
-#, fuzzy
-#| msgid "The RAID volume name \"%s\" is already in use."
 msgid "The RAID volume name \"{}\" is already in use."
-msgstr "El nom del volum RAID «%s» ja s'utilitza."
+msgstr "El nom del volum RAID «{}» ja s'utilitza."
 
 #: pyanaconda/vnc.py:257
 msgid "The VNC server is now running."
@@ -4994,16 +4927,19 @@ msgid ""
 "system. For this reason, logging into this system as the root user is best "
 "done only to perform system maintenance or administration."
 msgstr ""
+"El compte de root s'utilitza per a l'administració del sistema.\n"
+"\n"
+"L'usuari root (també conegut com a superusuari) té accés complet a tot el "
+"sistema. Per aquest motiu, és millor iniciar la sessió en aquest sistema com "
+"a usuari root només per fer-ne el manteniment o l'administració."
 
 #: pyanaconda/modules/storage/disk_selection/utils.py:36
 msgid "The selected disk {} is not recognized."
 msgstr "El disc seleccionat {} no es reconeix."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1209
-#, fuzzy
-#| msgid "The size \"%s\" is invalid."
 msgid "The size \"{}\" is invalid."
-msgstr "La mida «%s» no és vàlida."
+msgstr "La mida «{}» no és vàlida."
 
 #: pyanaconda/ui/gui/spokes/software_selection.py:422
 msgid ""
@@ -5017,20 +4953,12 @@ msgstr ""
 "canviar les vostres seleccions de programari."
 
 #: pyanaconda/ui/gui/spokes/software_selection.py:454
-#, fuzzy
-#| msgid ""
-#| "The software marked for installation has the following errors.  This is "
-#| "likely caused by an error with your installation source.  You can quit "
-#| "the installer, change your software source, or change your software "
-#| "selections."
 msgid ""
 "The software marked for installation has the following warnings. These are "
 "not fatal, but you may wish to make changes to your software selections."
 msgstr ""
-"El programari marcat per a la instal·lació té els següents errors. Això "
-"probablement es deu a un error en l'origen de la instal·lació. Podeu sortir "
-"del programa d'instal·lació, canviar el vostre origen de programari, o "
-"canviar les vostres seleccions de programari."
+"El programari marcat per a la instal·lació té les advertències següents. No "
+"són greus, però potser voldreu fer canvis a la selecció de programari."
 
 #: pyanaconda/ui/gui/spokes/custom_storage.py:822
 msgid ""
@@ -5042,13 +4970,11 @@ msgstr ""
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:736
 msgid "The system has been properly subscribed"
-msgstr ""
+msgstr "El sistema s'ha subscrit correctament"
 
 #: pyanaconda/ui/gui/spokes/subscription.glade:677
-#, fuzzy
-#| msgid "This file system may not be resized."
 msgid "The system is currently not registered."
-msgstr "Aquest sistema de fitxers no s'hauria de redimensionar."
+msgstr "Actualment el sistema no està registrat."
 
 #: pyanaconda/modules/storage/checker/utils.py:248
 msgid ""
@@ -5056,12 +4982,13 @@ msgid ""
 "system features on the boot file system. Upgrade the firmware or change the "
 "file system type."
 msgstr ""
+"El sistema no podrà arrencar. El microprogramari no admet les funcionalitats "
+"del sistema de fitxers XFS al sistema de fitxers d'arrencada. Actualitzeu el "
+"microprogramari o canvieu el tipus de sistema de fitxers."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:764
-#, fuzzy
-#| msgid "The volume group name \"%s\" is already in use."
 msgid "The volume group name \"{}\" is already in use."
-msgstr "El nom de grup de volums «%s» ja està en ús."
+msgstr "El nom de grup de volums «{}» ja s'utilitza."
 
 #: pyanaconda/errors.py:126
 msgid ""
@@ -5273,6 +5200,11 @@ msgid ""
 "in NPIV mode or when automatic LUN scanning is disabled via a kernel module "
 "parameter."
 msgstr ""
+"Per utilitzar discs SCSI connectats per zFCP, heu de proporcionar el número "
+"de dispositiu FCP. Calen el WWPN de l'emmagatzematge i el LUN FCP si "
+"l'adaptador zFCP no està configurat en mode NPIV o si l'exploració "
+"automàtica de LUN està desactivada mitjançant un paràmetre del mòdul del "
+"nucli."
 
 #: pyanaconda/core/constants.py:224
 msgid "Too short"
@@ -5370,20 +5302,16 @@ msgstr "Linux desconegut"
 
 #: pyanaconda/core/kickstart/addon.py:138
 msgid "Unknown name of the %addon section."
-msgstr ""
+msgstr "Nom desconegut de la secció %addon."
 
 #: pyanaconda/modules/storage/partitioning/manual/manual_partitioning.py:73
 msgid "Unknown or invalid device '{}' specified"
 msgstr "El dispositiu especificat '{}' és desconegut o no és vàlid"
 
 #: pyanaconda/modules/storage/partitioning/manual/manual_partitioning.py:82
-#, fuzzy
-#| msgid ""
-#| "Unknown or invalid format '%(format)s' specified for device '%(device)s'"
 msgid "Unknown or invalid format '{}' specified for device '{}'"
 msgstr ""
-"El format especificat '%(format)s', és desconegut o no és vàlid, per al "
-"dispositiu '%(device)s'"
+"S'ha especificat un format «{}» desconegut o no vàlid per al dispositiu «{}»"
 
 #: pyanaconda/ui/gui/spokes/network.glade:2420
 msgctxt "GUI|Network"
@@ -5574,25 +5502,17 @@ msgstr ""
 "físics o utilitzeu --useexisting."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:759
-#, fuzzy
-#| msgid "Volume group \"%s\" given in volgroup command does not exist."
 msgid "Volume group \"{}\" given in volgroup command does not exist."
-msgstr ""
-"El grup de volums «%s» que heu proporcionat en l'ordre volgroup no existeix."
+msgstr "El grup de volums «{}» indicat a l'ordre volgroup no existeix."
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:744
-#, fuzzy
-#| msgid ""
-#| "Volume group given physical extent size of \"%(extentSize)s\", but must "
-#| "be one of:\n"
-#| "%(validExtentSizes)s."
 msgid ""
 "Volume group given physical extent size of \"{}\", but must be one of:\n"
 "{}."
 msgstr ""
-"El grup de volums dóna una mida d'extensió física de\"%(extentSize)s\", però "
-"ha de ser un de:\n"
-"%(validExtentSizes)s."
+"S'ha indicat una mida d'extensió física «{}» per al grup de volums, però ha "
+"de ser una de:\n"
+"{}."
 
 #: pyanaconda/ui/gui/spokes/welcome.glade:292
 msgid "WELCOME"
@@ -5636,14 +5556,11 @@ msgid "Waiting for %s threads to finish"
 msgstr "S'està esperant que finalitzin %s fils d'execució"
 
 #: pyanaconda/ui/gui/spokes/software_selection.py:255
-#, fuzzy
-#| msgid ""
-#| "Error checking software dependencies.  <a href=\"\">Click for details.</a>"
 msgid ""
 "Warning checking software dependencies.  <a href=\"\">Click for details.</a>"
 msgstr ""
-"S'ha produït un error en comprovar les dependències del programari. <a "
-"href=\"\">Feu clic per als detalls.</a>"
+"S'ha produït una advertència en comprovar les dependències del programari.  "
+"<a href=\"\">Feu clic per als detalls.</a>"
 
 #: pyanaconda/ui/gui/spokes/software_selection.py:211
 #: pyanaconda/ui/tui/spokes/software_selection.py:172
@@ -5781,10 +5698,8 @@ msgstr ""
 
 #: pyanaconda/ui/gui/spokes/network.glade:153
 #: pyanaconda/ui/gui/spokes/network.glade:286
-#, fuzzy
-#| msgid "Network"
 msgid "Wi-Fi Networks"
-msgstr "Xarxa"
+msgstr "Xarxes Wi-Fi"
 
 #: pyanaconda/vnc.py:185
 msgid "Will try to connect again in 15 seconds..."
@@ -5835,6 +5750,24 @@ msgid ""
 "* Some drives support re-configuration of sector sizes, for example by "
 "running 'hdparm --set-sector-size=<SIZE> <DEVICE>'.\n"
 msgstr ""
+"Solucions alternatives per a instal·lacions manuals:\n"
+"* Seleccioneu només els discs amb la mateixa mida de sector durant la "
+"instal·lació manual en mode gràfic o de text.\n"
+"* Quan se seleccionin per a la instal·lació discs amb mides de sector "
+"diferents, limiteu cada grup de volums LVM creat a fer servir volums físics "
+"amb la mateixa mida de sector. Això només es pot fer en mode gràfic, al radi "
+"de particionatge personalitzat.\n"
+"\n"
+"Solucions alternatives per a instal·lacions amb kickstart:\n"
+"* Limiteu els discs que s'utilitzen per al particionatge especificant "
+"'ignoredisk --drives=..' o 'ignoredisk --only-use=..'.\n"
+"* Especifiqueu quins discs s'han d'utilitzar per a cada volum físic LVM "
+"creat: 'partition pv.1 --ondisk=..'.\n"
+"\n"
+"Solucions alternatives generals:\n"
+"* Es pot fer servir un esquema de particions simple en lloc de LVM.\n"
+"* Algunes unitats permeten reconfigurar la mida del sector, per exemple "
+"executant 'hdparm --set-sector-size=<SIZE> <DEVICE>'.\n"
 
 #: pyanaconda/ui/gui/spokes/lib/ntp_dialog.glade:158
 msgid "Working"
@@ -6094,18 +6027,14 @@ msgstr ""
 "El vostre %s ha d'estar sobre una partició separada o un volum lògic separat."
 
 #: pyanaconda/modules/storage/checker/utils.py:223
-#, fuzzy
-#| msgid ""
-#| "Your BIOS-based system needs a special partition to boot from a GPT disk "
-#| "label. To continue, please create a 1MiB 'biosboot' type partition."
 msgid ""
 "Your BIOS-based system needs a special partition to boot from a GPT disk "
 "label. To continue, please create a 1MiB 'biosboot' type partition on the {} "
 "disk."
 msgstr ""
 "El vostre sistema basat en BIOS necessita una partició especial per arrencar "
-"des d'una etiqueta de disc GPT. Per continuar, creu un tipus de partició "
-"«biosboot» d'1 MiB."
+"des d'una etiqueta de disc GPT. Per continuar, creeu una partició de tipus «"
+"biosboot» d'1 MiB al disc {}."
 
 #: pyanaconda/ui/gui/spokes/lib/storage_dialogs.py:81
 #, python-format
@@ -6480,12 +6409,9 @@ msgid "_Device number:"
 msgstr "Número de _dispositiu:"
 
 #: pyanaconda/ui/gui/spokes/custom_storage.glade:1447
-#, fuzzy
-#| msgctxt "GUI|Advanced User"
-#| msgid "_Save Changes"
 msgctxt "GUI|Custom Partitioning"
 msgid "_Discard All Changes"
-msgstr "De_sa els canvis"
+msgstr "_Descarta tots els canvis"
 
 #: pyanaconda/ui/gui/spokes/advstorage/iscsi.glade:203
 msgctxt "GUI|Advanced Storage|iSCSI|Configure"
@@ -6545,7 +6471,7 @@ msgstr "Servidor intermediari _FTP"
 #: pyanaconda/ui/gui/spokes/installation_progress.py:107
 msgctxt "GUI|Progress"
 msgid "_Finish Installation"
-msgstr "_Finalitza la instal·lació"
+msgstr "_Acaba la instal·lació"
 
 #: pyanaconda/ui/gui/spokes/lib/dasdfmt.glade:160
 msgctxt "GUI|DAD Format Dialog"
@@ -7246,7 +7172,7 @@ msgstr "logvol --noformat ha d'utilitzar també l'opció --onpart."
 
 #: pyanaconda/modules/subscription/runtime.py:451
 msgid "product name unknown"
-msgstr ""
+msgstr "nom del producte desconegut"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:515
 msgid "raid --noformat must also use the --device option."
@@ -7390,7 +7316,7 @@ msgstr ""
 
 #: pyanaconda/ui/gui/spokes/subscription.py:1084
 msgid "{} subscriptions attached to the system"
-msgstr ""
+msgstr "{} subscripcions adjuntes al sistema"
 
 #. TRANSLATORS: Password error message from libreport library needs to be joined with "You will have to press <b>Done</b> twice to confirm it." add a missing '.'
 #: pyanaconda/core/constants.py:219
