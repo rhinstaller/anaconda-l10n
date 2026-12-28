@@ -57,7 +57,7 @@ msgstr ""
 "Project-Id-Version: anaconda 32.22\n"
 "Report-Msgid-Bugs-To: anaconda-devel@lists.fedoraproject.org\n"
 "POT-Creation-Date: 2026-09-30 04:14+0000\n"
-"PO-Revision-Date: 2026-12-18 04:11+0000\n"
+"PO-Revision-Date: 2026-12-28 19:05+0000\n"
 "Last-Translator: Linus Xu <linus_xu@live.com>\n"
 "Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 "projects/anaconda/f45/zh_CN/>\n"
@@ -4270,50 +4270,35 @@ msgid "Stratis"
 msgstr "Stratis"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1372
-#, fuzzy
-#| msgid "Partition \"{}\" given in part command does not exist."
 msgid "Stratis filesystem \"{}\" given in stratisfs command does not exist."
-msgstr "part 命令中指定的分区 “{}” 不存在。"
+msgstr "stratisfs 命令中指定的 Stratis 文件系统 “{}” 不存在。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1381
-#, fuzzy
-#| msgid "Logical volume name \"{}\" is already in use in volume group \"{}\"."
 msgid "Stratis filesystem name \"{}\" is already in use in pool \"{}\"."
-msgstr "逻辑卷名称“{}”已经在卷组“{}”中使用。"
+msgstr "Stratis 文件系统名称“{}”已经在池“{}”中使用。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:251
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:532
-#, fuzzy
-#| msgid "Btrfs partition \"{}\" is defined multiple times."
 msgid "Stratis partition \"{}\" is defined multiple times."
-msgstr "Btrfs 分区 “{}” 被定义多次。"
+msgstr "Stratis 分区 “{}” 被定义多次。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1301
-#, fuzzy
-#| msgid ""
-#| "Btrfs volume defined without any member devices. Either specify member "
-#| "devices or use --useexisting."
 msgid ""
 "Stratis pool \"{}\" defined without any member devices. Either specify "
 "member devices or use --useexisting."
 msgstr ""
-"Btrfs 卷的定义中没有任何成员设备。请指定成员设备，或者用 --useexisting 选项。"
+"Stratis 池 “{}” 的定义中没有任何成员设备。请指定成员设备，或者用 --"
+"useexisting 选项。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1268
-#, fuzzy
-#| msgid "Btrfs volume \"{}\" specified with --useexisting does not exist."
 msgid "Stratis pool \"{}\" specified with --useexisting does not exist."
-msgstr "--useexiting 选项指定的 Btrfs 卷“{}”不存在。"
+msgstr "--useexiting 选项指定的 Stratis 池“{}”不存在。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1287
-#, fuzzy
-#| msgid ""
-#| "Btrfs partition \"{}\" has a format of \"{}\", but should have a format "
-#| "of \"btrfs\"."
 msgid ""
 "Stratis pool member \"{}\" has a format of \"{}\", but should have a format "
 "of \"stratis\"."
-msgstr "Btrfs 分区“{}”的格式为“{}”，但应该是“btrfs”格式。"
+msgstr "Stratis 池“{}”的格式为“{}”，但应该是“stratis”格式。"
 
 #: pyanaconda/core/constants.py:234
 msgid "Strong"
@@ -4533,10 +4518,8 @@ msgid "The RAID volume name \"{}\" is already in use."
 msgstr "名为“{}”的 RAID 卷已在使用。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1307
-#, fuzzy
-#| msgid "The RAID volume name \"{}\" is already in use."
 msgid "The Stratis pool name \"{}\" is already in use."
-msgstr "名为“{}”的 RAID 卷已在使用。"
+msgstr "名为“{}”的 Stratis 池已在使用。"
 
 #: pyanaconda/ui/gui/spokes/advstorage/dasd.glade:327
 msgid "The added DASD can be found under \"Local Standard Disks.\""
@@ -4789,7 +4772,7 @@ msgstr "您输入的密码不一致，请重试。"
 msgid ""
 "The password for %s is using the MD5 hash function, which is no longer "
 "supported. Please use a different hash function, such as SHA512."
-msgstr ""
+msgstr "%s 的密码使用了不再受支持的 MD5 哈希函数。请使用其他哈希函数，比如 SHA512。"
 
 #: pyanaconda/core/constants.py:191
 msgid "The password is empty."
@@ -5141,11 +5124,8 @@ msgid "Tried to use undefined partition \"{}\" in RAID specification."
 msgstr "已尝试按 RAID 标准使用未定义分区“{}”。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:1293
-#, fuzzy
-#| msgid ""
-#| "Tried to use undefined partition \"{}\" in Btrfs volume specification."
 msgid "Tried to use undefined partition \"{}\" in Stratis pool specification."
-msgstr "已尝试按 Btrfs 卷的标准使用未定义分区“{}”。"
+msgstr "尝试在 Stratis 池中使用未定义的分区“{}”。"
 
 #: pyanaconda/modules/storage/partitioning/custom/custom_partitioning.py:766
 msgid "Tried to use undefined partition \"{}\" in Volume Group specification"
@@ -5516,8 +5496,8 @@ msgid ""
 "needed.\n"
 "\n"
 msgstr ""
-"警告：检测到原子系统。 不推荐对部署目录做出手动更改，因其可能损坏系统完整"
-"性。 仅在必要时修改/etc、/var 或引导加载程序配置。\n"
+"警告：已探测到 Atomic 系统。 不推荐对部署目录做出手动更改，因其可能破坏系统完"
+"整性。 仅在必要时修改 /etc、/var 或引导加载程序配置。\n"
 "\n"
 
 #: pyanaconda/ui/tui/spokes/kernel_warning.py:40
